@@ -17,3 +17,6 @@ Pour une exploration significative, lire puis enrichir `six-omega-map.md` du pro
  
 ## Essai
 Comparer avec/sans cette méthode sur des tâches identiques : fidélité au cap, préservation des acquis, exactitude du statut des preuves, répétition de pistes déjà écartées, coût en contexte/temps et liberté d'exploration. Un test de scénario vérifie la logique ; seule une campagne comparative permet de juger l'efficacité réelle.
+
+## Signature courte CAAP — Cap, Acquis, Action, Preuve
+Aux étapes significatives, une ligne suffit : `C: objectif | A: référence validée | A: action effective | P: preuve/état de preuve`. Ajouter `→ correction` seulement si un écart apparaît. Avant l'action, indiquer son statut prévu et la preuve attendue ; après, remplacer par l'action effective et son résultat sourcé. Une preuve absente se note « à vérifier » ; une extrapolation reste une extrapolation. La trace est une aide à la continuité et à l'audit, pas une affirmation de vérité automatique. Regrouper les étapes triviales ; garder les détails dans leurs sources.

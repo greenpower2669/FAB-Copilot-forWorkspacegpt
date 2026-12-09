@@ -73,3 +73,5 @@ Une publication FAB Copilot n'est considérée vérifiée qu'après re-télécha
 
 ## FAB-OMEGA-001 — outil Six Oméga (expérimental)
 La projection intentionnelle garde le cap et les acquis aux charnières, avec exploration libre et audit approfondi facultatif. La carte `six-omega-map.md` conserve les cycles, progrès, régressions et pistes abandonnées sur preuves ; elle complète les mémoires existantes et respecte toutes leurs règles. [Méthode](skills/fab-copilot/references/six-omega.md). Aucune efficacité comparative encore établie.
+
+**CAAP** : signature légère de Six Oméga, une ligne par étape significative, preuve et statut explicites, correction conditionnelle. Expérimentation documentaire, pas contrôle automatique.

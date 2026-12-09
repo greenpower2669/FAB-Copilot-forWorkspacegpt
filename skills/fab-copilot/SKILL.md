@@ -128,3 +128,5 @@ Si l'API suivante accepte directement les PNG binaires, utiliser cette voie et *
 
 ## FAB-OMEGA-001 — Six Oméga, outil expérimental de recentrage
 Pour une exploration significative, lire [Six Oméga](references/six-omega.md) et la carte `six-omega-map.md` du dépôt concerné. Aux charnières, retrouver brièvement cap, acquis, contribution et preuve ; consigner les cycles et branches abandonnées avec leurs conditions de réouverture. La créativité reste libre à chaque étape ; l'audit approfondi est facultatif et proportionné. Les cinq mémoires et les validations existantes gardent leur rôle. Les preuves d'exécution restent distinctes des hypothèses et extrapolations.
+
+Signature courte **CAAP (Cap, Acquis, Action, Preuve)** : une ligne aux étapes significatives, correction seulement en cas d'écart ; voir [format et conditions](references/six-omega.md#signature-courte-caap--cap-acquis-action-preuve).

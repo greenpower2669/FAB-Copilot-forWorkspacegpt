@@ -14,6 +14,8 @@
 
 ## FAB-OMEGA-001 — expérimentation Six Oméga
 - [x] Définir méthode, carte et point d'entrée de la skill sur branche expérimentale.
-- [ ] Vérifier les liens de reprise Djipie et JPilot et l'application à la prochaine mission significative.
+- [x] Vérifier par relecture GitHub les cartes et points d'entrée Djipie et JPilot (SO-FAB-003).
+- [x] Ajouter CAAP et réaliser un premier exercice rétrospectif de distinction d'opérations (SO-FAB-002).
+- [ ] Vérifier l'application réelle de CAAP à la prochaine mission significative.
 - [ ] Comparer avec/sans Six Oméga sur scénarios identiques : cap, acquis, preuves, réouverture motivée, contexte/temps et liberté d'exploration ; conserver les traces.
 - [ ] Après bilan et décision de Fab, intégrer à la version distribuée si validé. La release v0.4.0 reste la référence de production.

@@ -255,3 +255,5 @@ Après re-téléchargement de la Release, validation du SHA-256 et présence des
 
 ## FAB-OMEGA-001 — nouvelle brique expérimentale
 `SKILL.md` → [référence Six Oméga](skills/fab-copilot/references/six-omega.md) → [carte des cycles du dépôt](six-omega-map.md) ou carte propre au projet/agent. Les preuves restent dans leurs sources ; les cinq mémoires gardent leur fonction. La brique est documentaire, pas un intercepteur logiciel.
+
+CAAP : format de trace dans la référence Six Oméga, utilisé dans les cartes locales des cycles ; liens vers les preuves externes et correction conditionnelle.
