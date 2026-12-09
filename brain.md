@@ -70,3 +70,6 @@ Le dépôt conditionne sa skill via GitHub Actions. `release-version.txt`, cohé
 
 ### Preuve de Release FAB Copilot
 Une publication FAB Copilot n'est considérée vérifiée qu'après re-téléchargement de ses assets depuis GitHub Release, validation du fichier SHA-256 et contrôle des règles attendues dans le ZIP. Le workflow matérialise cette fin de chaîne par le tag technique `verified-vX.Y.Z`. Pour v0.4.0, `v0.4.0` et `verified-v0.4.0` sont tous deux présents.
+
+## FAB-OMEGA-001 — outil Six Oméga (expérimental)
+La projection intentionnelle garde le cap et les acquis aux charnières, avec exploration libre et audit approfondi facultatif. La carte `six-omega-map.md` conserve les cycles, progrès, régressions et pistes abandonnées sur preuves ; elle complète les mémoires existantes et respecte toutes leurs règles. [Méthode](skills/fab-copilot/references/six-omega.md). Aucune efficacité comparative encore établie.

@@ -125,3 +125,6 @@ Le dépôt FAB Copilot possède un workflow GitHub Actions `.github/workflows/re
 ## Réversibilité
 
 Si l'API suivante accepte directement les PNG binaires, utiliser cette voie et **ne plus déclencher** le contournement lié à JSON/Base64. Si le volume est minuscule, poursuivre même avec Base64. Faire évoluer les seuils avec les résultats réels, sans changer la philosophie.
+
+## FAB-OMEGA-001 — Six Oméga, outil expérimental de recentrage
+Pour une exploration significative, lire [Six Oméga](references/six-omega.md) et la carte `six-omega-map.md` du dépôt concerné. Aux charnières, retrouver brièvement cap, acquis, contribution et preuve ; consigner les cycles et branches abandonnées avec leurs conditions de réouverture. La créativité reste libre à chaque étape ; l'audit approfondi est facultatif et proportionné. Les cinq mémoires et les validations existantes gardent leur rôle. Les preuves d'exécution restent distinctes des hypothèses et extrapolations.

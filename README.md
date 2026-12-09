@@ -67,3 +67,5 @@ Licence MIT pour le code original ici. Superpowers est distinct, cité comme ins
 ## ZIP de réinstallation — 0.4.0
 
 Le workflow `release-skill.yml` lit `release-version.txt`, fabrique `fab-copilot-v0.4.0-skill.zip` avec `SKILL.md` à la racine et `references/`, vérifie son contenu, crée le tag `v0.4.0` si nécessaire puis publie/actualise la GitHub Release.
+## Six Oméga — expérimentation FAB-OMEGA-001
+[Outil de recentrage et capitalisation scientifique](skills/fab-copilot/references/six-omega.md) · [Carte des cycles](six-omega-map.md). Développement sur branche expérimentale, complément aux mémoires existantes, sans changement de la version publiée.

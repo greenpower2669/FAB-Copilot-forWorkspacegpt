@@ -11,3 +11,9 @@
 
 ## Validation future utile
 - [ ] Lors d'un prochain projet consommateur, vérifier l'application réelle de FAB-MEM-004, FAB-APK-TEMP-001 et du registre IMMUTABLE sans perte d'information.
+
+## FAB-OMEGA-001 — expérimentation Six Oméga
+- [x] Définir méthode, carte et point d'entrée de la skill sur branche expérimentale.
+- [ ] Vérifier les liens de reprise Djipie et JPilot et l'application à la prochaine mission significative.
+- [ ] Comparer avec/sans Six Oméga sur scénarios identiques : cap, acquis, preuves, réouverture motivée, contexte/temps et liberté d'exploration ; conserver les traces.
+- [ ] Après bilan et décision de Fab, intégrer à la version distribuée si validé. La release v0.4.0 reste la référence de production.

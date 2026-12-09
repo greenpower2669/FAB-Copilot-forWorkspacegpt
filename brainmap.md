@@ -252,3 +252,6 @@ Le fichier `.sha256` est produit **depuis `dist-release/`** et référence uniqu
 
 ### 14.3 Marqueur de vérification publié
 Après re-téléchargement de la Release, validation du SHA-256 et présence des règles attendues dans le ZIP, le workflow pousse `verified-vX.Y.Z`. Ce tag technique est la preuve observable de fin de chaîne ; il n'est jamais créé avant les contrôles.
+
+## FAB-OMEGA-001 — nouvelle brique expérimentale
+`SKILL.md` → [référence Six Oméga](skills/fab-copilot/references/six-omega.md) → [carte des cycles du dépôt](six-omega-map.md) ou carte propre au projet/agent. Les preuves restent dans leurs sources ; les cinq mémoires gardent leur fonction. La brique est documentaire, pas un intercepteur logiciel.

@@ -26,3 +26,6 @@
 
 ## Validation finale v0.4.0 — 12/10/2026
 Les refs `v0.4.0` et `verified-v0.4.0` sont toutes deux résolues. Selon le workflow courant, `verified-v0.4.0` n'est poussé qu'après re-téléchargement du ZIP et du fichier SHA-256 depuis la Release, validation du checksum et contrôle des règles essentielles dans `SKILL.md`. Aucun incident de Release reste ouvert ; seule la validation de réimport par Fab est externe au dépôt.
+
+## FAB-OMEGA-001 — écart méthodologique rapporté, 09/12/2026
+Fab rapporte des substitutions d'opérations et des conclusions de bancs insuffisamment traçables sur PrimeMax. Le témoignage motive un test de fidélité au cap ; les chiffres historiques et la cause d'une éventuelle régression du modèle ne sont pas établis dans ce dépôt. Hypothèse de prévention : projection intentionnelle, preuve de l'opération et arbre des cycles. Validation comparative ouverte.

@@ -25,3 +25,7 @@
 - **Commande :** intégrer les nouvelles règles, relire l'ensemble, merger et produire une vraie Release avec ZIP installable sans dépendre d'une création manuelle de tag.
 - **Produit attendu :** Release GitHub `v0.4.0` ; ZIP `fab-copilot-v0.4.0-skill.zip` vérifié, contenant notamment FAB-DEBUG-001, FAB-MEM-004, FAB-IMMUTABLE-001, FAB-CLOSE-001, FAB-APK-TEMP-001 et FAB-REL-001.
 - **Statut :** **Livré, à valider**. Les refs `v0.4.0` et `verified-v0.4.0` sont résolues ; le tag de preuve n'est créé qu'après re-téléchargement du ZIP publié, validation du SHA-256 et contrôle des règles attendues. Reste uniquement la réimportation/validation de la skill par Fab.
+
+## FAB-OMEGA-001 — Six Oméga, 09/12/2026
+- Demande de Fab : intégrer et tester Six Oméga dans FAB-Copilot, Djipie et JPilot ; garder la méthodologie au centre, le cap et les acquis, et une carte factuelle des cycles, avancées, régressions et voies abandonnées de l'arbre des possibles.
+- Statut : expérimentation documentaire sur branche dédiée ; essai comparatif et validation en usage à effectuer avant une éventuelle diffusion.
